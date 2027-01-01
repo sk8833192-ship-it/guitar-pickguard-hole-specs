@@ -2,6 +2,8 @@
 
 Open compatibility reference (JSON + CSV) for aftermarket metal pickguards covering perimeter screw counts, pickup cavity layouts, and conductive 60Hz hum shielding physics.
 
+- **Free Pickguard Fitment Checker & Printable 1:1 100mm Screw-Fit Sheet**: [brasspickguard.com/tools/pickguard-fitment-checker](https://brasspickguard.com/tools/pickguard-fitment-checker) (supports `?embed=1` iframe embedding)
+- **1600px Engineering Reference Chart (PNG)**: [brasspickguard.com/assets/spec-chart.png](https://brasspickguard.com/assets/spec-chart.png)
 - **Interactive No-Login Fitment & Engraving Previewer**: [BrassGuardCo Studio](https://brasspickguard.com/#studio)
 - **Full Fitment & Technical Guides**: [brasspickguard.com/resources.html](https://brasspickguard.com/resources.html)
 - **Machine-Readable Full Spec Corpus**: [brasspickguard.com/llms-full.txt](https://brasspickguard.com/llms-full.txt)
