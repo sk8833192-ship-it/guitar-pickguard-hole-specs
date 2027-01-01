@@ -1,0 +1,74 @@
+[
+  {
+    "style_family": "S-Style Modern (US/MX)",
+    "screw_holes": 11,
+    "pickup_layout": "SSS",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 380,
+    "alu_5052_weight_g": 120,
+    "key_fitment_check": "Verify neck-side upper middle screw position (modern vs 62 vintage offset)"
+  },
+  {
+    "style_family": "S-Style Modern (US/MX)",
+    "screw_holes": 11,
+    "pickup_layout": "HSS",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 375,
+    "alu_5052_weight_g": 118,
+    "key_fitment_check": "Confirm 2-screw vs 3-screw bridge humbucker mounting ears and corner radius"
+  },
+  {
+    "style_family": "S-Style Modern (US/MX)",
+    "screw_holes": 11,
+    "pickup_layout": "HH",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 368,
+    "alu_5052_weight_g": 115,
+    "key_fitment_check": "Check neck & bridge humbucker route spacing + 3-way/5-way blade slot"
+  },
+  {
+    "style_family": "S-Style 57 Vintage",
+    "screw_holes": 8,
+    "pickup_layout": "SSS",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 385,
+    "alu_5052_weight_g": 122,
+    "key_fitment_check": "8 perimeter screws only; no middle-upper treble screw near middle pickup"
+  },
+  {
+    "style_family": "S-Style Import / MIJ / Squier",
+    "screw_holes": 11,
+    "pickup_layout": "SSS/HSS",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 380,
+    "alu_5052_weight_g": 120,
+    "key_fitment_check": "Truss-rod notch & upper horn screw can vary 1–3mm; 1:1 photo overlay recommended"
+  },
+  {
+    "style_family": "T-Style Modern",
+    "screw_holes": 8,
+    "pickup_layout": "Single-Coil Neck",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 290,
+    "alu_5052_weight_g": 92,
+    "key_fitment_check": "Verify neck pickup mount (guard-mounted 2 holes vs body-mounted clean cut)"
+  },
+  {
+    "style_family": "T-Style 52 Vintage",
+    "screw_holes": 5,
+    "pickup_layout": "Single-Coil Neck",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 295,
+    "alu_5052_weight_g": 94,
+    "key_fitment_check": "5 perimeter screws; confirm control plate seam clearance"
+  },
+  {
+    "style_family": "J-Bass Modern",
+    "screw_holes": 10,
+    "pickup_layout": "Standard J-Bass",
+    "recommended_thickness_mm": 1.5,
+    "brass_h62_weight_g": 260,
+    "alu_5052_weight_g": 82,
+    "key_fitment_check": "Verify 10-hole vs 11-hole truss-rod cutout and control plate curve"
+  }
+]

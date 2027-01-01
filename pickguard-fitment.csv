@@ -1,0 +1,9 @@
+style_family,screw_holes,pickup_layout,recommended_thickness_mm,brass_h62_weight_g,alu_5052_weight_g,key_fitment_check
+S-Style Modern (US/MX),11,SSS,1.5,380,120,Verify neck-side upper middle screw position (modern vs 62 vintage offset)
+S-Style Modern (US/MX),11,HSS,1.5,375,118,Confirm 2-screw vs 3-screw bridge humbucker mounting ears and corner radius
+S-Style Modern (US/MX),11,HH,1.5,368,115,Check neck & bridge humbucker route spacing + 3-way/5-way blade slot
+S-Style 57 Vintage,8,SSS,1.5,385,122,8 perimeter screws only; no middle-upper treble screw near middle pickup
+S-Style Import / MIJ / Squier,11,SSS/HSS,1.5,380,120,Truss-rod notch & upper horn screw can vary 1–3mm; 1:1 photo overlay recommended
+T-Style Modern,8,Single-Coil Neck,1.5,290,92,Verify neck pickup mount (guard-mounted 2 holes vs body-mounted clean cut)
+T-Style 52 Vintage,5,Single-Coil Neck,1.5,295,94,5 perimeter screws; confirm control plate seam clearance
+J-Bass Modern,10,Standard J-Bass,1.5,260,82,Verify 10-hole vs 11-hole truss-rod cutout and control plate curve
