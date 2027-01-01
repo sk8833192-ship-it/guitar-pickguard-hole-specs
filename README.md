@@ -29,3 +29,11 @@ Open compatibility reference (JSON + CSV) for aftermarket metal pickguards cover
 - `pickguard-fitment.csv` — Spreadsheet-ready CSV table
 
 *Independent aftermarket reference compiled by [BrassGuardCo](https://brasspickguard.com/). All guitar model style terms are used solely for dimensional fitment compatibility; not affiliated with any OEM guitar manufacturer.*
+
+## Free Interactive Tool, Live Embed & 1600px Reference Chart
+
+- **No-Login Browser Calculator**: [Metal Guitar Pickguard Fitment & EMI Shielding Checker](https://brasspickguard.com/tools/pickguard-fitment-checker.html)
+- **Cross-Site Embeddable Widget (`?embed=1`)**: [Live Embed Endpoint](https://brasspickguard.com/tools/pickguard-fitment-checker.html?embed=1) (explicitly permits `frame-ancestors *` for blogs, wikis, and club resource pages)
+- **1600x1000 Unwatermarked Engineering Chart**: [Download PNG](https://brasspickguard.com/assets/spec-chart.png) | [Download SVG](https://brasspickguard.com/assets/spec-chart.svg)
+- **Live GitHub Pages Reference & Embed Demo**: [https://sk8833192-ship-it.github.io/guitar-pickguard-hole-specs/](https://sk8833192-ship-it.github.io/guitar-pickguard-hole-specs/)
+- **Deep Spec Guides**: [Primary Comparison Guide](https://brasspickguard.com/custom/strat-11-hole-sss-metal-pickguard.html) · [Compatibility Guide](https://brasspickguard.com/custom/tele-8-hole-metal-pickguard.html) · [Technical Reference Hub](https://brasspickguard.com/resources.html) · [Machine-Readable Corpus (llms-full.txt)](https://brasspickguard.com/llms-full.txt)
