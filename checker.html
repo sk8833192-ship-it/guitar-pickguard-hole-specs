@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guitar Pickguard Fitment &amp; Bore Spec Checker — Open-Source Luthier Utility</title>
+  <meta name="description" content="Free, ad-free, MIT open-source utility for verifying S-Style, T-Style, and J-Bass pickguard screw patterns, imperial vs metric potentiometer bores, material mass, and 100mm calibration ruler." />
+  <style>
+    :root { --bg:#fafaf9; --card:#ffffff; --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --accent:#92400e; --ok:#047857; --warn:#b45309; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    header { background:#fff; border-bottom:1px solid var(--line); padding:16px 20px; }
+    .wrap { max-width:980px; margin:0 auto; padding:0 16px; }
+    .top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .brand { font-weight:700; font-size:17px; color:var(--accent); text-decoration:none; }
+    .badge { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px; background:#fef3c7; color:var(--accent); border:1px solid #fcd34d; font-weight:600; }
+    .links { display:flex; gap:14px; font-size:13px; }
+    .links a { color:var(--muted); text-decoration:none; font-weight:500; }
+    .links a:hover { color:var(--accent); }
+    main { padding:24px 0 56px; }
+    h1 { margin:0 0 6px; font-size:26px; letter-spacing:-0.02em; }
+    .sub { margin:0 0 22px; color:var(--muted); font-size:15px; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:start; }
+    @media (max-width:780px) { .grid { grid-template-columns:1fr; } }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; box-shadow:0 1px 2px rgba(28,25,23,.04); }
+    label { display:block; font-size:13px; font-weight:600; margin:12px 0 5px; color:#44403c; }
+    select, input { width:100%; padding:10px 12px; border:1px solid #d6d3d1; border-radius:8px; font-size:14px; background:#fff; color:var(--ink); }
+    .kpis { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:14px; }
+    .kpi { background:#fafaf9; border:1px solid var(--line); border-radius:10px; padding:12px; }
+    .kpi .k { font-size:12px; color:var(--muted); }
+    .kpi .v { font-size:19px; font-weight:700; color:var(--accent); margin-top:2px; }
+    .kpi .s { font-size:12px; color:var(--muted); }
+    .checks { list-style:none; padding:0; margin:10px 0 0; }
+    .checks li { padding:9px 11px; border-radius:8px; margin-bottom:8px; font-size:13px; border:1px solid #d1fae5; background:#ecfdf5; color:#065f46; }
+    .checks li.warn { border-color:#fde68a; background:#fffbeb; color:#92400e; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    button { cursor:pointer; padding:9px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; font-size:13px; font-weight:600; }
+    button.sec { background:#fff; color:var(--accent); }
+    .ruler { margin-top:14px; background:#fff; border:1px dashed #a8a29e; border-radius:8px; padding:10px; text-align:center; }
+    table { width:100%; border-collapse:collapse; font-size:13px; margin-top:12px; }
+    th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; }
+    th { background:#f5f5f4; font-weight:600; }
+    footer { border-top:1px solid var(--line); padding:20px 0; font-size:13px; color:var(--muted); }
+    footer a { color:var(--accent); text-decoration:none; }
+    @media print { header, .no-print, footer { display:none !important; } body { background:#fff; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div>
+        <a class="brand" href="./checker.html">Guitar Pickguard Fitment &amp; Bore Checker</a>
+        <span class="badge">MIT Open Source · Offline-Capable</span>
+      </div>
+      <nav class="links">
+        <a href="https://github.com/sk8833192-ship-it/guitar-pickguard-hole-specs">GitHub Source</a>
+        <a href="./pickguard-fitment.json">JSON Dataset</a>
+        <a href="./pickguard-fitment.csv">CSV Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Pickguard Screw-Hole, Potentiometer Bore &amp; Weight Checker</h1>
+    <p class="sub">Verify perimeter screw patterns, pickup route clearance, CTS imperial (9.53mm) vs metric (8.0mm) potentiometer shafts, and plate mass before cutting or swapping pickguards. Runs 100% client-side with zero tracking.</p>
+
+    <div class="grid">
+      <section class="card no-print">
+        <label for="model">Instrument Style &amp; Hole Pattern</label>
+        <select id="model"></select>
+
+        <label for="pot">Potentiometer Shaft Standard</label>
+        <select id="pot">
+          <option value="imperial">Imperial CTS / Bourns — 3/8" (9.53 mm bore needed)</option>
+          <option value="metric">Metric Alpha / Import — M8 (8.0 mm bore)</option>
+          <option value="mini">Mini Potentiometer — M7 (7.0 mm bore)</option>
+        </select>
+
+        <label for="material">Plate Material &amp; Thickness</label>
+        <select id="material">
+          <option value="brass15">Solid H62 Brass — 1.5 mm (8.43 g/cm³ · Full Faraday Shield)</option>
+          <option value="alu15">5052 Anodized Aluminum — 1.5 mm (2.68 g/cm³ · Full Shield)</option>
+          <option value="alu10">Thin Sheet Aluminum — 1.0 mm (Flex / Bridge Resonance Risk)</option>
+          <option value="pvc23">3-Ply PVC / Celluloid — 2.3 mm (Non-Conductive)</option>
+        </select>
+
+        <label for="origin">Neck / Body Origin Check</label>
+        <select id="origin">
+          <option value="usmx">US / Mexico Standard Routing</option>
+          <option value="mij">Japan (MIJ / CIJ) or Import Routing</option>
+          <option value="custom">Partscaster / Aftermarket Body</option>
+        </select>
+
+        <div class="actions">
+          <button id="copyBtn" type="button">Copy Fitment Checklist</button>
+          <button id="dlJsonBtn" class="sec" type="button">Export Spec JSON</button>
+          <button id="printBtn" class="sec" type="button">Print 100mm Calibration Bar</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="kpis">
+          <div class="kpi"><div class="k">Perimeter Screws</div><div class="v" id="outHoles">—</div><div class="s" id="outPickup">—</div></div>
+          <div class="kpi"><div class="k">Estimated Plate Weight</div><div class="v" id="outMass">—</div><div class="s" id="outThick">—</div></div>
+          <div class="kpi"><div class="k">Pot Bore Diameter</div><div class="v" id="outBore">—</div><div class="s" id="outBoreNote">—</div></div>
+          <div class="kpi"><div class="k">60Hz EMI Shielding</div><div class="v" id="outShield">—</div><div class="s">Requires bridge ground continuity</div></div>
+        </div>
+        <ul id="checkList" class="checks"></ul>
+        <div class="ruler">
+          <div style="font-size:12px;color:#57534e;margin-bottom:4px;">100 mm Print Verification Scale (print at 100% / Actual Size, verify with caliper before tracing)</div>
+          <svg width="100mm" height="16mm" viewBox="0 0 100 16" style="max-width:100%;">
+            <rect x="0" y="0" width="100" height="16" fill="#fff" stroke="#1c1917" stroke-width="0.4"/>
+            <g stroke="#1c1917" stroke-width="0.35">
+              <line x1="0" y1="0" x2="0" y2="9"/><line x1="10" y1="0" x2="10" y2="7"/><line x1="20" y1="0" x2="20" y2="7"/>
+              <line x1="30" y1="0" x2="30" y2="7"/><line x1="40" y1="0" x2="40" y2="7"/><line x1="50" y1="0" x2="50" y2="10"/>
+              <line x1="60" y1="0" x2="60" y2="7"/><line x1="70" y1="0" x2="70" y2="7"/><line x1="80" y1="0" x2="80" y2="7"/>
+              <line x1="90" y1="0" x2="90" y2="7"/><line x1="100" y1="0" x2="100" y2="9"/>
+            </g>
+            <text x="2" y="14" font-size="3.5" fill="#1c1917">0</text>
+            <text x="47" y="14" font-size="3.5" fill="#1c1917">50 mm</text>
+            <text x="86" y="14" font-size="3.5" fill="#1c1917">100 mm</text>
+          </svg>
+        </div>
+      </section>
+    </div>
+
+    <section class="card no-print" style="margin-top:20px;">
+      <h2 style="margin:0 0 8px;font-size:17px;">Open Fitment Reference Matrix</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Style Family</th><th>Screws</th><th>Pickup Layout</th><th>1.5mm Brass</th><th>1.5mm Alu</th><th>Primary Fitment Check</th></tr></thead>
+          <tbody id="refBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Open-source guitar hardware reference utility licensed under MIT. Source &amp; JSON/CSV specs:
+      <a href="https://github.com/sk8833192-ship-it/guitar-pickguard-hole-specs">github.com/sk8833192-ship-it/guitar-pickguard-hole-specs</a>.
+      Independent technical reference; not affiliated with any guitar manufacturer.
+    </div>
+  </footer>
+
+  <script>
+    const SPECS = [
+      { family: 'S-Style Modern (US/MX)', holes: 11, pickup: 'SSS', brass: 380, alu: 120, pvc: 95, check: 'Verify upper-middle screw offset near middle pickup (modern vs 62 vintage).' },
+      { family: 'S-Style Modern (US/MX)', holes: 11, pickup: 'HSS', brass: 375, alu: 118, pvc: 93, check: 'Confirm 2-screw vs 3-screw bridge humbucker mounting ears and corner radius.' },
+      { family: 'S-Style Modern (US/MX)', holes: 11, pickup: 'HH', brass: 368, alu: 115, pvc: 90, check: 'Check neck & bridge humbucker route spacing plus 3-way/5-way blade slot.' },
+      { family: 'S-Style 57 Vintage', holes: 8, pickup: 'SSS', brass: 385, alu: 122, pvc: 97, check: '8 perimeter screws only; no treble screw adjacent to middle pickup.' },
+      { family: 'S-Style Import / MIJ', holes: 11, pickup: 'SSS/HSS', brass: 380, alu: 120, pvc: 95, check: 'Truss-rod notch & upper horn screw often shift 1–3 mm; verify with 1:1 tracing.' },
+      { family: 'T-Style Modern', holes: 8, pickup: 'Single-Coil Neck', brass: 290, alu: 92, pvc: 74, check: 'Confirm guard-mounted (2 screw holes) vs body-mounted clean neck pickup cutout.' },
+      { family: 'T-Style 52 Vintage', holes: 5, pickup: 'Single-Coil Neck', brass: 295, alu: 94, pvc: 76, check: '5 perimeter screws; confirm flush seam clearance against metal control plate.' },
+      { family: 'J-Bass Modern', holes: 10, pickup: 'Standard J-Bass', brass: 260, alu: 82, pvc: 66, check: 'Confirm 10-hole vs 11-hole truss-rod cutout and control plate arc match.' }
+    ];
+
+    const $ = (id) => document.getElementById(id);
+    const modelSel = $('model'), potSel = $('pot'), matSel = $('material'), orgSel = $('origin');
+
+    SPECS.forEach((s, i) => {
+      const o = document.createElement('option');
+      o.value = i; o.textContent = `${s.family} — ${s.holes} Holes (${s.pickup})`;
+      modelSel.appendChild(o);
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${s.family}</td><td>${s.holes}</td><td>${s.pickup}</td><td>~${s.brass} g</td><td>~${s.alu} g</td><td>${s.check}</td>`;
+      $('refBody').appendChild(tr);
+    });
+
+    function render() {
+      const s = SPECS[+modelSel.value];
+      const pot = potSel.value, mat = matSel.value, org = orgSel.value;
+      const massMap = { brass15: s.brass, alu15: s.alu, alu10: Math.round(s.alu * 0.67), pvc23: s.pvc };
+      const thickMap = { brass15: '1.5 mm Solid H62 Brass', alu15: '1.5 mm 5052 Aluminum', alu10: '1.0 mm Thin Sheet Alu', pvc23: '2.3 mm 3-Ply PVC' };
+      const boreMap = { imperial: ['9.53 mm (3/8")', 'CTS / Bourns US thread'], metric: ['8.00 mm (M8)', 'Alpha / import thread'], mini: ['7.00 mm (M7)', 'Mini pot shaft'] };
+      const shieldMap = { brass15: 'High (Metal)', alu15: 'High (Metal)', alu10: 'Medium (Thin)', pvc23: 'None (Foil req.)' };
+
+      $('outHoles').textContent = `${s.holes} Screws`;
+      $('outPickup').textContent = `Pickup layout: ${s.pickup}`;
+      $('outMass').textContent = `~${massMap[mat]} g`;
+      $('outThick').textContent = thickMap[mat];
+      $('outBore').textContent = boreMap[pot][0];
+      $('outBoreNote').textContent = boreMap[pot][1];
+      $('outShield').textContent = shieldMap[mat];
+
+      const items = [
+        { warn: false, txt: `Pattern check: ${s.check}` }
+      ];
+      if (pot === 'imperial' && org === 'mij') {
+        items.push({ warn: true, txt: 'Bore mismatch alert: Import/MIJ plates default to 8.0mm holes; upgrading to 3/8" (9.53mm) CTS pots requires 9.53mm bores.' });
+      } else {
+        items.push({ warn: false, txt: `Potentiometer bore: drill/cut ${boreMap[pot][0]} with anti-rotation tab clearance.` });
+      }
+      if (mat === 'alu10') {
+        items.push({ warn: true, txt: 'Rigidity warning: 1.0mm aluminum can flex or buzz around neck pickup screws. 1.5mm rigid plate is preferred.' });
+      }
+      if (org !== 'usmx') {
+        items.push({ warn: true, txt: 'Tolerance advisory: Import and aftermarket bodies vary 1–3mm at horn screws and neck pocket width. Verify with a 1:1 caliper-checked trace.' });
+      }
+      if (mat === 'brass15' || mat === 'alu15') {
+        items.push({ warn: false, txt: 'Countersink check: 1.5mm metal guards seat standard oval-head wood screws flush without stripping factory screw depth.' });
+      }
+
+      $('checkList').innerHTML = items.map(i => `<li class="${i.warn ? 'warn' : ''}">${i.txt}</li>`).join('');
+      return { style_family: s.family, screw_holes: s.holes, pickup_layout: s.pickup, potentiometer_bore: boreMap[pot][0], material: thickMap[mat], est_weight_g: massMap[mat], body_origin: org, checks: items.map(i => i.txt) };
+    }
+
+    [modelSel, potSel, matSel, orgSel].forEach(el => el.addEventListener('change', render));
+    $('copyBtn').addEventListener('click', () => {
+      const r = render();
+      navigator.clipboard?.writeText(`${r.style_family} (${r.screw_holes}H ${r.pickup_layout}) | ${r.material} (~${r.est_weight_g}g) | Pot bore: ${r.potentiometer_bore}\n- ` + r.checks.join('\n- '));
+      $('copyBtn').textContent = 'Copied!';
+      setTimeout(() => $('copyBtn').textContent = 'Copy Fitment Checklist', 1400);
+    });
+    $('dlJsonBtn').addEventListener('click', () => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(render(), null, 2)], { type: 'application/json' }));
+      a.download = 'pickguard-fitment-spec.json'; a.click();
+    });
+    $('printBtn').addEventListener('click', () => window.print());
+    render();
+  </script>
+</body>
+</html>
