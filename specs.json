@@ -1,0 +1,622 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "schemaVersion": "1.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updatedAt": "2027-01-02",
+  "brand": {
+    "name": "BrassGuardCo",
+    "url": "https://brasspickguard.com",
+    "tagline": "Custom Engraved Black Anodized Aluminum & Solid Brass Guitar Pickguards",
+    "email": "hello@brasspickguard.com",
+    "sameAs": [
+      "https://github.com/sk8833192-ship-it/guitar-pickguard-hole-specs",
+      "https://github.com/sk8833192-ship-it/guitar-pickguard-hole-specs/blob/main/docs/compatibility-matrix.md",
+      "https://github.com/sk8833192-ship-it/guitar-pickguard-hole-specs/blob/main/docs/embed-integration.md",
+      "https://github.com/sk8833192-ship-it/guitar-pickguard-hole-specs/releases/tag/v1.0.0",
+      "https://sk8833192-ship-it.github.io/guitar-pickguard-hole-specs/",
+      "https://sk8833192-ship-it.github.io/guitar-pickguard-hole-specs/embed-demo.html",
+      "https://sk8833192-ship-it.github.io/guitar-pickguard-hole-specs/spec-sheet.html",
+      "https://gist.github.com/sk8833192-ship-it/6550cc341c77ff37ebeeead06350bfb6",
+      "https://gist.github.com/sk8833192-ship-it/b3b129fd29ef6907b4f6d3e1b8994469",
+      "https://devhunt.org/tool/pickguard-fitment-bore-spec-checker",
+      "https://www.libhunt.com/r/guitar-pickguard-hole-specs",
+      "https://dev.to/leolili/modeling-electric-guitar-pickguard-screw-hole-specs-60hz-shielding-in-json-open-dataset-5bd4",
+      "https://dev.to/leolili/100mm-calibrated-css-media-print-templates-metal-pickguard-mass-math-3ohm"
+    ]
+  },
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "ja"
+  ],
+  "ddpCountries": [
+    "US",
+    "CA",
+    "GB",
+    "AU",
+    "NZ",
+    "SG",
+    "DE",
+    "FR",
+    "ES",
+    "IT",
+    "JP"
+  ],
+  "pricingTiersUsd": [
+    {
+      "sku": "brassguardco-anodized-black",
+      "id": "anodized-black",
+      "label": "1.5mm Matte Black Anodized Aluminum (Laser-Engraved)",
+      "priceUsd": 95,
+      "ddpShippingIncluded": true,
+      "preAuthHoldHours": 72
+    },
+    {
+      "sku": "brassguardco-brushed-brass",
+      "id": "brushed-brass",
+      "label": "1.5mm Solid Brushed Brass (Chemically Etched Artwork)",
+      "priceUsd": 149,
+      "ddpShippingIncluded": true,
+      "preAuthHoldHours": 72
+    },
+    {
+      "sku": "brassguardco-full-metal-kit",
+      "id": "full-metal-kit",
+      "label": "Engraved Pickguard + Matched Control Plate / Rear Trem Cover",
+      "priceUsd": 189,
+      "ddpShippingIncluded": true,
+      "preAuthHoldHours": 72
+    }
+  ],
+  "verifiedSpecifications": [
+    {
+      "parameter": "Compatible Models",
+      "value": "Modern 11-Hole S-Style (US/MX/MIJ checked), Vintage 8-Hole S-Style, 8-Hole T-Style, 10-Hole J-Bass"
+    },
+    {
+      "parameter": "Pickup Routings",
+      "value": "SSS (3 Single-Coil), HSS (Bridge Humbucker), HH (Dual Humbucker), SS (2 Single-Coil)"
+    },
+    {
+      "parameter": "Plate Thickness & Weight",
+      "value": "1.5mm 5052 anodized aluminum (~120g, stiff vs 1.0mm sheet) or 1.5mm solid H62 brass (~380g; dial-gauge verified at 1.47mm ±0.03mm after brushing & etching)"
+    },
+    {
+      "parameter": "Engraving & Surface Feel",
+      "value": "Black Alu: smooth bead-blasted hard anodize with exposed silver laser lines · H62 Brass: brushed finish with deep tactile chemical etching"
+    },
+    {
+      "parameter": "Edge & Screw Beveling",
+      "value": "Hand-deburred anti-scratch chamfered perimeter + CNC countersunk mounting holes (safe for picking wrist & guitar lacquer)"
+    },
+    {
+      "parameter": "Hole Verification & Pot Bores",
+      "value": "24h 1:1 hole-pattern proof pre-cut ($0 void if spacing differs); 3/8\" (9.5mm) US CTS standard or 8mm metric bores free on note"
+    },
+    {
+      "parameter": "Lead Time & Shipping",
+      "value": "10–15 business days workshop crafting + 7–10 days tracked crush-proof DDP delivery"
+    }
+  ],
+  "comparisonMatrix": {
+    "heading": "1.5mm Solid CNC Metal Pickguard vs. 3-Ply Plastic & Foil Tape",
+    "ourCol": "BrassGuardCo 1.5mm H62 Brass / 5052 Aluminum",
+    "altCol": "3-Ply PVC / Celluloid + Adhesive Foil",
+    "rows": [
+      [
+        "60Hz EMI / Stage Hum Shielding",
+        "Continuous solid conductive metal plate forms a grounded Faraday plane",
+        "Plastic offers zero shielding; peel-and-stick foil creases and loses continuity"
+      ],
+      [
+        "Plate Rigidity & Weight",
+        "1.5mm solid CNC plate: ~120g (5052 black aluminum) / ~380g (H62 solid brass)",
+        "2.2mm flexible PVC warps near bridge & cracks around jack/switch screws"
+      ],
+      [
+        "Artwork Permanence",
+        "Deep chemical etching in solid brass or bright silver fiber-laser in hardcoat aluminum",
+        "Printed vinyl stickers peel and fade under pick wear"
+      ],
+      [
+        "Hole & Pot Bore Precision",
+        "CNC-countersunk 8/10/11-hole patterns + 3/8\" (9.52mm) CTS pot bore verified",
+        "Stamped plastic tolerances drift 1–2mm on aftermarket necks and pots"
+      ],
+      [
+        "Fitment Protection",
+        "72h PayPal Auth hold + 24h manual workshop photo-fitment check ($0 void fee)",
+        "Restocking fees or unreturnable mismatched custom plates"
+      ]
+    ]
+  },
+  "honestEngineeringLimits": {
+    "heading": "Physical Limits & Aftermarket Fitment Honesty",
+    "points": [
+      "BrassGuardCo builds independent aftermarket plates (not OEM factory parts). Non-standard boutique bodies, vintage imports with moved truss-rod notches, or custom-routed cavities require sending a quick photo or scanned tracing during our free 24h verification step.",
+      "Raw brushed H62 solid brass (~380g) adds noticeable body weight and naturally develops warm patina from hand oils over time; if you want ultralight stability (~120g) and zero tarnish, choose 1.5mm Matte Black 5052 Anodized Aluminum.",
+      "T-Style 8-hole bodies do not accept 3-pickup SSS routing without wood modification — our live fitment checker flags body/pickup mismatches automatically."
+    ]
+  },
+  "factLayeredEvidence": {
+    "verifiedEvidence": [
+      "Plate stock: 1.5mm solid H62 brass (~380g typical S-Style plate) and 1.5mm 5052 matte black anodized aluminum (~120g typical S-Style plate).",
+      "Measured brass sheet tolerance: Nominal 1.5mm rolled H62 solid brass is checked per plate on a Japanese PEACOCK Model G 0.01mm dial thickness gauge, measuring 1.47mm (±0.03mm mill tolerance) after brushing and chemical etching.",
+      "Hardware bore specs: 3/8\" (9.525mm) standard CTS imperial potentiometer bores and CNC-chamfered countersunk perimeter screw holes.",
+      "Supported standard aftermarket layouts: 11-Hole Modern S-Style (SSS / HSS / HH), 8-Hole Vintage ’57 S-Style (SSS), 8-Hole T-Style (SS / HS), and 10-Hole J-Bass.",
+      "Surface permanence: Chemical deep etching on H62 brass; fiber-laser bright-silver engraving through anodized aluminum oxide layer."
+    ],
+    "designTargets": [
+      "Continuous conductive plate bridges control pots and switch chassis to ground for 60Hz single-coil hum reduction under neon and dimmer lighting.",
+      "1.5mm thickness eliminates pickguard warp while keeping standard pickup mounting screw lengths fully functional.",
+      "1:1 printable calibration verification sheet (with 100mm verification scale) lets builders confirm screw-hole centers before CNC cutting."
+    ],
+    "practicalRecommendations": [
+      "Count perimeter mounting screws (8 vs 11 on S-Style) and check the middle-pickup screw position (aligned vs offset) before finalizing your order.",
+      "For weight-sensitive long gigs or bright high-contrast line art, select 1.5mm Matte Black Anodized Aluminum ($95); for heirloom warmth and deep chemical etch relief, select 1.5mm Solid H62 Brass ($149).",
+      "Add the matched brass countersunk mounting screw kit (+$12) so screw heads sit flush against the metal chamfer without galvanic mismatch."
+    ]
+  },
+  "freeTools": [
+    {
+      "title": "Free Metal Guitar Pickguard Hole-Count, EMI Shielding & 1:1 Printable Fitment Checker",
+      "url": "https://brasspickguard.com/tools/pickguard-fitment-checker.html",
+      "embedUrl": "https://brasspickguard.com/tools/pickguard-fitment-checker?embed=1",
+      "referenceChartPng": "https://brasspickguard.com/assets/spec-chart.png",
+      "referenceChartSvg": "https://brasspickguard.com/assets/spec-chart.svg"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "strat-11-hole-sss-metal-pickguard",
+      "title": "11-Hole SSS Metal Pickguard for US, MX & MIJ S-Style Guitars",
+      "url": "https://brasspickguard.com/custom/strat-11-hole-sss-metal-pickguard.html",
+      "specs": [
+        {
+          "key": "Mounting & Proof",
+          "value": "11-Hole S-Style · 24h 1:1 hole-pattern check (US/MX/MIJ) · $0 void if off-spec"
+        },
+        {
+          "key": "Routing & Pot Bores",
+          "value": "SSS (3 Single-Coil) · 3/8\" (9.5mm) US CTS standard or 8mm metric free on note"
+        },
+        {
+          "key": "Plate & Weight",
+          "value": "1.5mm 5052 Anodized Alu (~120g) or 1.5mm Solid H62 Brass (~380g)"
+        },
+        {
+          "key": "Edge Finish",
+          "value": "Hand-deburred anti-scratch perimeter chamfer + CNC countersunk screw seats"
+        },
+        {
+          "key": "Delivery",
+          "value": "10–15 business days crafting + 7–10 days tracked DDP"
+        }
+      ]
+    },
+    {
+      "slug": "strat-11-hole-hss-brass-pickguard",
+      "title": "11-Hole HSS Solid Brass & Aluminum Pickguard (Bridge Humbucker)",
+      "url": "https://brasspickguard.com/custom/strat-11-hole-hss-brass-pickguard.html",
+      "specs": [
+        {
+          "key": "Mounting & Proof",
+          "value": "11-Hole S-Style · 24h 1:1 US/MX/MIJ hole check ($0 void hold)"
+        },
+        {
+          "key": "Routing",
+          "value": "HSS (Bridge Humbucker + 2 Single-Coils · open or covered check)"
+        },
+        {
+          "key": "Metal & Weight",
+          "value": "1.5mm H62 Brass (~380g) or 1.5mm 5052 Alu (~120g)"
+        },
+        {
+          "key": "Edge & Bores",
+          "value": "Deburred chamfered edge · 9.5mm CTS (8mm metric free on note)"
+        },
+        {
+          "key": "Delivery",
+          "value": "10–15d crafting + 7–10d worldwide DDP"
+        }
+      ]
+    },
+    {
+      "slug": "vintage-8-hole-57-s-style-pickguard",
+      "title": "Vintage 8-Hole '57 S-Style Metal Guitar Pickguard",
+      "url": "https://brasspickguard.com/custom/vintage-8-hole-57-s-style-pickguard.html",
+      "specs": [
+        {
+          "key": "Pattern",
+          "value": "8-Hole Vintage '57"
+        },
+        {
+          "key": "Default Routing",
+          "value": "SSS (HSS/HH also selectable)"
+        },
+        {
+          "key": "Thickness",
+          "value": "1.5mm solid metal"
+        },
+        {
+          "key": "Lead Time",
+          "value": "10–15 business days"
+        }
+      ]
+    },
+    {
+      "slug": "telecaster-8-hole-engraved-brass-pickguard",
+      "title": "T-Style 8-Hole Engraved Solid Brass & Aluminum Pickguard",
+      "url": "https://brasspickguard.com/custom/telecaster-8-hole-engraved-brass-pickguard.html",
+      "specs": [
+        {
+          "key": "Model & Proof",
+          "value": "T-Style 8-Hole · 24h 1:1 US/MX/MIJ hole & bridge-apron check"
+        },
+        {
+          "key": "Routing",
+          "value": "SS (T-Style standard neck single-coil cutout)"
+        },
+        {
+          "key": "Thickness & Finish",
+          "value": "1.5mm Acid-Etched H62 Brass or 1.5mm Black Anodized 5052 Alu"
+        },
+        {
+          "key": "Edge & Hardware",
+          "value": "Deburred chamfered edge · Optional 12pc countersunk screw set"
+        }
+      ]
+    },
+    {
+      "slug": "jazz-bass-10-hole-metal-pickguard",
+      "title": "J-Bass 10-Hole Engraved Aluminum & Brass Pickguard (Fits Jazz Bass)",
+      "url": "https://brasspickguard.com/custom/jazz-bass-10-hole-metal-pickguard.html",
+      "specs": [
+        {
+          "key": "Model",
+          "value": "J-Bass 10-Hole"
+        },
+        {
+          "key": "Routing",
+          "value": "SS / J-Bass"
+        },
+        {
+          "key": "Thickness",
+          "value": "1.5mm solid metal"
+        },
+        {
+          "key": "Delivery",
+          "value": "Worldwide DDP"
+        }
+      ]
+    },
+    {
+      "slug": "black-anodized-aluminum-pickguard",
+      "title": "1.5mm Matte Black Anodized Aluminum Pickguard (Silver Laser)",
+      "url": "https://brasspickguard.com/custom/black-anodized-aluminum-pickguard.html",
+      "specs": [
+        {
+          "key": "Material & Weight",
+          "value": "1.5mm 5052/6061 Matte Black Anodized Aluminum (~120g on S-Style)"
+        },
+        {
+          "key": "Engraving Feel",
+          "value": "Smooth satin surface with bright laser-exposed raw aluminum linework"
+        },
+        {
+          "key": "Edges & Countersinks",
+          "value": "Hand-deburred anti-scratch perimeter chamfer + flush CNC screw bevels"
+        },
+        {
+          "key": "Fitment Proof",
+          "value": "24h 1:1 hole check (US/MX/MIJ & 9.5mm/8mm pots) · $0 void hold"
+        },
+        {
+          "key": "Price",
+          "value": "From $95 DDP included"
+        }
+      ]
+    },
+    {
+      "slug": "chemically-etched-solid-brass-pickguard",
+      "title": "1.5mm Chemically Etched Solid H62 Brass Pickguard (~380g)",
+      "url": "https://brasspickguard.com/custom/chemically-etched-solid-brass-pickguard.html",
+      "specs": [
+        {
+          "key": "Material & Weight",
+          "value": "1.5mm Solid H62 Brushed Brass (~380g on S-Style; +270g vs 3-ply PVC)"
+        },
+        {
+          "key": "Engraving Process",
+          "value": "Deep tactile chemical relief etching (permanent recessed grooves)"
+        },
+        {
+          "key": "Edge & Screw Finish",
+          "value": "Deburred anti-scratch perimeter chamfer + CNC countersunk screw seats"
+        },
+        {
+          "key": "Fitment Protection",
+          "value": "24h 1:1 US/MX/MIJ hole proof · 72h auth hold with $0 void fee"
+        },
+        {
+          "key": "Tier & Shipping",
+          "value": "Brushed Brass ($149) · Rigid crush-proof DDP box"
+        }
+      ]
+    },
+    {
+      "slug": "emi-shielded-hh-humbucker-pickguard",
+      "title": "EMI-Shielded 1.5mm Metal HH Dual Humbucker Pickguard",
+      "url": "https://brasspickguard.com/custom/emi-shielded-hh-humbucker-pickguard.html",
+      "specs": [
+        {
+          "key": "Routing",
+          "value": "HH (Dual Humbucker · neck & bridge windows)"
+        },
+        {
+          "key": "Patterns & Proof",
+          "value": "11-Hole or 8-Hole · 24h 1:1 hole & pot-bore proof ($0 void hold)"
+        },
+        {
+          "key": "Shielding & Feel",
+          "value": "Continuous 1.5mm non-ferrous plate (Alu ~120g / H62 Brass ~380g)"
+        },
+        {
+          "key": "Edge & QC",
+          "value": "Deburred chamfered edge · Caliper-verified 1.5mm gauge"
+        }
+      ]
+    },
+    {
+      "slug": "custom-engraved-luthier-pickguard-kit",
+      "title": "Custom Engraved Luthier Pickguard Kit with Artwork Upload",
+      "url": "https://brasspickguard.com/custom/custom-engraved-luthier-pickguard-kit.html",
+      "specs": [
+        {
+          "key": "Artwork",
+          "value": "SVG, PNG, JPG, WebP"
+        },
+        {
+          "key": "Add-ons",
+          "value": "Screws + Horn Monogram"
+        },
+        {
+          "key": "Fonts",
+          "value": "Serif, Sans, Mono"
+        },
+        {
+          "key": "Support",
+          "value": "hello@brasspickguard.com"
+        }
+      ]
+    },
+    {
+      "slug": "matched-brass-pickguard-control-plate",
+      "title": "Matched Metal Pickguard + Control Plate / Tremolo Backplate Kit",
+      "url": "https://brasspickguard.com/custom/matched-brass-pickguard-control-plate.html",
+      "specs": [
+        {
+          "key": "Tier",
+          "value": "Full Metal Kit ($189)"
+        },
+        {
+          "key": "Includes",
+          "value": "Pickguard + Matched Plate"
+        },
+        {
+          "key": "Thickness",
+          "value": "1.5mm solid metal"
+        },
+        {
+          "key": "Delivery",
+          "value": "Rigid box DDP"
+        }
+      ]
+    },
+    {
+      "slug": "personalized-guitarist-gift-custom-pickguard",
+      "title": "Personalized Gift for Guitar Players: Custom Engraved Metal Pickguard",
+      "url": "https://brasspickguard.com/custom/personalized-guitarist-gift-custom-pickguard.html",
+      "specs": [
+        {
+          "key": "Gift Tiers (DDP Included)",
+          "value": "1.5mm Matte Black Aluminum $95 · 1.5mm Solid Brushed Brass $149 · Full Metal Kit $189"
+        },
+        {
+          "key": "Most Common Guitar Fits",
+          "value": "S-Style 11-Hole Modern (Fits Stratocaster) · S-Style 8-Hole Vintage · T-Style 8-Hole (Fits Telecaster) · J-Bass 10-Hole"
+        },
+        {
+          "key": "Personalization Options",
+          "value": "Art-Deco Geometric, Botanical Scrollwork, Custom Monogram/Date, or Uploaded Artwork (1-piece MOQ)"
+        },
+        {
+          "key": "Optional Gift Upgrade",
+          "value": "12pcs Matched Countersunk Screws (+$12) · Inner-Horn Serial/Dedication Plate (+$15)"
+        },
+        {
+          "key": "Drop-In Installation",
+          "value": "Mounts directly into factory screw holes with a standard Phillips screwdriver; zero wood routing"
+        },
+        {
+          "key": "Craft & Delivery",
+          "value": "10–15 business days CNC/etching + 7–10 days rigid-box tracked DDP (duties prepaid)"
+        }
+      ]
+    },
+    {
+      "slug": "diy-partscaster-budget-guitar-upgrade",
+      "title": "DIY Partscaster & Budget S-Style / T-Style Metal Pickguard Upgrade",
+      "url": "https://brasspickguard.com/custom/diy-partscaster-budget-guitar-upgrade.html",
+      "specs": [
+        {
+          "key": "Entry DIY Upgrade Tier",
+          "value": "1.5mm Matte Black 5052 Anodized Aluminum ($95 DDP, ~120g)"
+        },
+        {
+          "key": "Heirloom Brass Upgrade",
+          "value": "1.5mm Solid H62 Brushed Brass ($149 DDP, ~380g, +270g over 3-ply PVC)"
+        },
+        {
+          "key": "Control Bore Compatibility",
+          "value": "9.6mm (3/8\") CTS pot bores + standard 5-way/3-way blade switch slots"
+        },
+        {
+          "key": "Noise Reduction",
+          "value": "Continuous 1.5mm conductive ground plane cuts 60Hz single-coil hum under home LEDs & monitors"
+        },
+        {
+          "key": "Tools Required",
+          "value": "Standard Phillips screwdriver + 1/2\" wrench for pot nuts (15-minute swap)"
+        },
+        {
+          "key": "Fitment Insurance",
+          "value": "24h 1:1 screw-pattern verification for US, Mexican, MIJ & budget import bodies ($0 void if incompatible)"
+        }
+      ]
+    },
+    {
+      "slug": "band-logo-stage-gigging-metal-pickguard",
+      "title": "Custom Band Logo & Stage-Ready Metal Pickguard for Gigging Guitarists",
+      "url": "https://brasspickguard.com/custom/band-logo-stage-gigging-metal-pickguard.html",
+      "specs": [
+        {
+          "key": "Stage Shielding Material",
+          "value": "1.5mm Solid 5052 Anodized Aluminum ($95, ~120g) · 1.5mm Solid H62 Brass ($149, ~380g)"
+        },
+        {
+          "key": "Matched Rear/Control Plate",
+          "value": "Full Metal Kit ($189) adds matching rear trem cover or T-Style/J-Bass control plate"
+        },
+        {
+          "key": "Artwork Input",
+          "value": "SVG, high-contrast PNG/JPG/WebP band crests, emblems, or tour typography"
+        },
+        {
+          "key": "Hardware Upgrade",
+          "value": "Optional 12pcs solid brass or black countersunk screw set (+$12)"
+        },
+        {
+          "key": "Fits Popular Stage Models",
+          "value": "S-Style 11-Hole / 8-Hole · T-Style 8-Hole · J-Bass 10-Hole (SSS, HSS, HH, SS)"
+        },
+        {
+          "key": "Workshop Verification",
+          "value": "24h 1:1 hole & artwork proof check before payment capture · tracked DDP"
+        }
+      ]
+    },
+    {
+      "slug": "guitar-tribute-memorial-engraved-pickguard",
+      "title": "Custom Engraved Memorial, Handwritten Signature & Tribute Pickguard",
+      "url": "https://brasspickguard.com/custom/guitar-tribute-memorial-engraved-pickguard.html",
+      "specs": [
+        {
+          "key": "Permanent Craft Methods",
+          "value": "Fiber Laser on 1.5mm Matte Black Aluminum ($95) · Deep Chemical Etch on 1.5mm H62 Brass ($149)"
+        },
+        {
+          "key": "Inner-Horn Dedication Option",
+          "value": "Optional Lower-Horn Monogram / Serial Date Plate (+$15)"
+        },
+        {
+          "key": "Accepted Tribute Artwork",
+          "value": "Scanned handwriting, custom illustrations, dates, coordinates, or minimalist monograms (rights-owned)"
+        },
+        {
+          "key": "Minimum Stroke Standard",
+          "value": "Automated real-pixel physics verification flags hairline strokes <0.35mm before checkout"
+        },
+        {
+          "key": "Protected Shipping",
+          "value": "Rigid crush-proof presentation box · 10–15d craft + 7–10d tracked DDP"
+        }
+      ]
+    },
+    {
+      "slug": "solid-brass-vs-anodized-aluminum-vs-pvc-pickguard",
+      "title": "1.5mm Brass vs Black Aluminum vs PVC Pickguard: Shielding Test",
+      "url": "https://brasspickguard.com/custom/solid-brass-vs-anodized-aluminum-vs-pvc-pickguard.html",
+      "specs": [
+        {
+          "key": "1.5mm Solid H62 Brass ($149 DDP)",
+          "value": "~380g (+270g vs PVC) · 1.47mm (±0.03mm) PEACOCK gauge verified · Deep chemical etch · Natural patina"
+        },
+        {
+          "key": "1.5mm 5052 Black Aluminum ($95 DDP)",
+          "value": "~120g (~+25g vs PVC) · Rigid vs 1.0mm sheet · Silver fiber-laser linework · Matte anti-glare finish"
+        },
+        {
+          "key": "Full Metal Matched Kit ($189 DDP)",
+          "value": "1.5mm front guard + grain-matched rear trem cover (S-Style) or control plate (T-Style / J-Bass)"
+        },
+        {
+          "key": "Stock 3-Ply PVC Baseline",
+          "value": "~95–105g · ~2.2mm thick · Warps between 8 vintage screws · Static pick pop & patchy foil"
+        },
+        {
+          "key": "Magnetic & Edge Safety",
+          "value": "100% non-ferrous (zero magnetic string pull) · Hand-deburred anti-scratch chamfers + CNC countersinks"
+        }
+      ]
+    },
+    {
+      "slug": "us-mx-mij-pickguard-screw-hole-fitment-guide",
+      "title": "US vs Mexico vs MIJ Pickguard Screw-Hole & Pot Bore Guide",
+      "url": "https://brasspickguard.com/custom/us-mx-mij-pickguard-screw-hole-fitment-guide.html",
+      "specs": [
+        {
+          "key": "Modern 11-Hole S-Style",
+          "value": "Fits US/MX modern 11-hole S-Style standard · '62/MIJ middle-screw shift checked in 24h 1:1 proof"
+        },
+        {
+          "key": "Vintage 8-Hole '57 S-Style",
+          "value": "8 perimeter countersunk holes · Rigid 1.5mm plate never bows across wide vintage spans"
+        },
+        {
+          "key": "T-Style 8-Hole & J-Bass 10-Hole",
+          "value": "8-hole T-Style (neck-pickup hole check) · 10-hole J-Bass flush control-plate contour"
+        },
+        {
+          "key": "Potentiometer Bores",
+          "value": "3/8\" (9.525mm) US CTS standard · 8.0mm metric Japanese/import bores machined at $0 extra"
+        },
+        {
+          "key": "Verified Thickness & Guarantee",
+          "value": "1.5mm Alu ($95) or 1.47mm (±0.03mm PEACOCK gauge) H62 Brass ($149) · 72h $0-void hold"
+        }
+      ]
+    },
+    {
+      "slug": "printable-1-to-1-guitar-pickguard-fitment-templates",
+      "title": "Free 1:1 Printable Guitar Pickguard Fitment Templates (PDF)",
+      "url": "https://brasspickguard.com/custom/printable-1-to-1-guitar-pickguard-fitment-templates.html",
+      "specs": [
+        {
+          "key": "Free Interactive Checker",
+          "value": "/tools/pickguard-fitment-checker.html (no login · 100.0mm calibration print sheet · ?embed=1 ready)"
+        },
+        {
+          "key": "Supported Paper Sizes",
+          "value": "A4 (210×297mm) and US Letter (8.5×11 in) — must print at 100% Actual Size"
+        },
+        {
+          "key": "Included Template Families",
+          "value": "S-Style 11-Hole Modern (US/MX & MIJ check), S-Style 8-Hole '57, T-Style 8-Hole, J-Bass 10-Hole"
+        },
+        {
+          "key": "Pot Bore Reference Circles",
+          "value": "3/8\" (9.525mm) US CTS imperial + 8.0mm metric import reference circles"
+        },
+        {
+          "key": "Workshop Pricing (DDP)",
+          "value": "$95 1.5mm Black Alu · $149 1.5mm Solid H62 Brass · $189 Full Metal Kit (Front + Back/Control Plate)"
+        }
+      ]
+    }
+  ]
+}
